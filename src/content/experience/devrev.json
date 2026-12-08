@@ -1,0 +1,35 @@
+{
+  "title": "DevRev",
+  "summary": "Worked directly with enterprise customers on AI-powered support systems, CRM integrations and customer-specific automation.",
+  "order": 1,
+  "featured": true,
+  "status": "published",
+  "company": "DevRev",
+  "role": "Applied AI Engineer — Forward Deployed Engineering",
+  "period": "April 2026 – November 2026",
+  "employment": "Full-time",
+  "location": "Chennai, India",
+  "overview": "At DevRev, I worked directly on enterprise customer implementations. I translated support and CRM requirements into AI agents, TypeScript snap-ins, API integrations, workflows and reporting, then helped validate and refine the solutions during deployment.",
+  "contributions": [
+    "I helped take customer engagements from workflow discovery and technical design through implementation, validation and production support.",
+    "I built conversational support capabilities, knowledge-grounded agent workflows and external tool integrations.",
+    "I developed CRM synchronization, migration, webhook-driven automation and TypeScript snap-ins for customer-specific processes.",
+    "I worked on dashboards, reporting, operational alerts and exception handling so the solutions fit real support operations."
+  ],
+  "technologies": [
+    "TypeScript",
+    "Python",
+    "REST APIs",
+    "Webhooks",
+    "AI agents",
+    "CRM integrations"
+  ],
+  "relatedWork": [
+    "one8-agent",
+    "crm-synchronization",
+    "enterprise-workflow-automation",
+    "enterprise-analytics-assistant",
+    "support-operations"
+  ],
+  "additional": false
+}

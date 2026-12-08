@@ -1,0 +1,25 @@
+{
+  "title": "Argentina Ministry of Education — Early-warning System",
+  "summary": "I worked on predictive analytics intended to identify students who might need additional support.",
+  "order": 13,
+  "featured": false,
+  "status": "published",
+  "company": "M2P Fintech / Mad Street Den",
+  "category": "Machine Learning",
+  "problem": "Educational institutions may benefit from identifying risk patterns early enough to consider supportive intervention. Predictions must be interpreted carefully and cannot replace human judgment.",
+  "solution": [
+    "The project used available educational data for an early-warning predictive workflow.",
+    "Data preparation, predictive modelling and evaluation supported identification of potential risk patterns."
+  ],
+  "contribution": [
+    "I worked on machine-learning and predictive-analytics aspects of the system."
+  ],
+  "detail": true,
+  "customers": [
+    "Argentina Ministry of Education"
+  ],
+  "metrics": [],
+  "outcomes": [
+    "The intended value was earlier identification of students who might benefit from support. No claim is made about deployment scale or reduced dropout rates."
+  ]
+}

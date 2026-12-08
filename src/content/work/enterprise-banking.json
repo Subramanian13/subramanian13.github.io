@@ -1,0 +1,27 @@
+{
+  "title": "HDFC Bank — Enterprise Implementations",
+  "summary": "I worked on customer-specific workflows, reporting, data reconciliation and operational automation for HDFC Bank through DevRev.",
+  "order": 15,
+  "featured": false,
+  "status": "published",
+  "company": "DevRev",
+  "category": "Enterprise Integrations",
+  "problem": "Enterprise platforms must fit existing processes, controls and reporting requirements. Standard features often need configuration or custom engineering to support those operating needs.",
+  "solution": [
+    "Customer-specific workflow and process automation.",
+    "Operational dashboards, reporting, alerts and notifications.",
+    "Data reconciliation associated with implementation requirements."
+  ],
+  "contribution": [
+    "I translated implementation requirements into platform configurations and custom engineering work.",
+    "I worked on workflows, reporting and data-related requirements within the DevRev engagement."
+  ],
+  "detail": true,
+  "customers": [
+    "HDFC Bank"
+  ],
+  "metrics": [],
+  "outcomes": [
+    "The work supported HDFC Bank’s operational requirements. Specific usage and numerical outcomes are not available for public reporting."
+  ]
+}

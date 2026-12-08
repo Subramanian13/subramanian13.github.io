@@ -1,0 +1,84 @@
+{
+  "title": "ContextOS",
+  "summary": "A project intelligence prototype that compares delivery risks and recovery options using deterministic scheduling and explicit assumptions.",
+  "order": 3,
+  "featured": true,
+  "status": "published",
+  "category": "Project Intelligence / Professional Services",
+  "problem": "Project teams need to understand dependencies, blockers and the consequences of proposed schedule changes.",
+  "users": "Professional services delivery teams",
+  "features": [
+    {
+      "title": "Schedule analysis",
+      "description": "Validate dependencies, detect cycles and calculate a critical path.",
+      "image": {
+        "src": "/images/projects/contextos/portfolio.webp",
+        "alt": "Project portfolio overview",
+        "caption": "Project portfolio overview — actual project screen using demonstration data."
+      }
+    },
+    {
+      "title": "Recovery options",
+      "description": "Compare a baseline schedule with hypothetical unblock dates and proposed changes.",
+      "image": {
+        "src": "/images/projects/contextos/recovery-analysis.webp",
+        "alt": "Delivery risk and recovery analysis",
+        "caption": "Delivery risk and recovery analysis — actual project screen using demonstration data."
+      }
+    },
+    {
+      "title": "Portfolio view",
+      "description": "Review project scheduling, resources and delivery risks across a portfolio.",
+      "image": {
+        "src": "/images/projects/contextos/recovery-intelligence.webp",
+        "alt": "Evidence-backed recovery intelligence",
+        "caption": "Evidence-backed recovery intelligence — actual project screen using demonstration data."
+      }
+    }
+  ],
+  "workflow": [
+    "Portfolio overview",
+    "Dependency validation",
+    "Critical-path analysis",
+    "Blocker analysis",
+    "Read-only schedule comparison"
+  ],
+  "decisions": [
+    "The scheduler, not the language model, owns dates and feasibility.",
+    "Hypothetical unblock dates remain separate from actual forecasts.",
+    "The application uses synthetic project data and is not an official Rocketlane product."
+  ],
+  "detail": true,
+  "screenshots": [
+    {
+      "src": "/images/projects/contextos/portfolio.webp",
+      "alt": "Project portfolio overview",
+      "caption": "Project portfolio overview — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/contextos/recovery-analysis.webp",
+      "alt": "Delivery risk and recovery analysis",
+      "caption": "Delivery risk and recovery analysis — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/contextos/recovery-intelligence.webp",
+      "alt": "Evidence-backed recovery intelligence",
+      "caption": "Evidence-backed recovery intelligence — actual project screen using demonstration data."
+    }
+  ],
+  "github": "https://github.com/Subramanian13/ContextOS",
+  "architecture": [
+    "React client and FastAPI read endpoints",
+    "Deterministic scheduler and application service",
+    "PostgreSQL for project and proposal state",
+    "AI-generated analysis constrained by validated evidence and allowlisted actions"
+  ],
+  "demo": "https://contextos-app-subramanian13.onrender.com/",
+  "motivation": "I built ContextOS to help project teams understand why delivery schedules slip and what a proposed recovery action would change. It combines explicit scheduling logic with evidence-grounded explanations.",
+  "statusNote": "Independent functional demonstration using synthetic project data. Schedule changes shown in the product are scenario outcomes, not claims about real customer delivery.",
+  "future": [
+    "Expand project-management integrations.",
+    "Improve support for complex resource constraints and portfolio planning.",
+    "Validate recovery suggestions with delivery teams."
+  ]
+}

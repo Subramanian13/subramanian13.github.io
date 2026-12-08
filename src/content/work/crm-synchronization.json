@@ -1,0 +1,27 @@
+{
+  "title": "CRM Synchronization and Data Migration",
+  "summary": "I worked on integrations that kept customer information aligned across HubSpot, LeadSquared and DevRev.",
+  "order": 3,
+  "featured": true,
+  "status": "published",
+  "company": "DevRev",
+  "category": "Enterprise Integrations",
+  "problem": "Support teams lose customer context when CRM records are fragmented across systems. Manual transfers and inconsistent data make operational work slower and less reliable.",
+  "solution": [
+    "HubSpot–DevRev bidirectional and incremental synchronization connected supported records through APIs and events.",
+    "LeadSquared migration, record consolidation and reconciliation supported the transfer of existing customer data.",
+    "The work included mapping information between platform schemas and validating the resulting records."
+  ],
+  "contribution": [
+    "I developed API integration logic, custom automation components and synchronization workflows.",
+    "I supported migration activities and reconciliation to improve consistency across the connected systems."
+  ],
+  "detail": true,
+  "architecture": [
+    "External CRM → API or supported event → integration component → DevRev record update and reconciliation.",
+    "Conceptual representation; no internal schema or customer data is shown."
+  ],
+  "outcomes": [
+    "The integrations supported a more unified view of customer information and reduced reliance on manual transfer. No numerical outcome is available."
+  ]
+}

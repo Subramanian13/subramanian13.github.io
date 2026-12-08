@@ -1,0 +1,17 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactCTA from '../components/ContactCTA.astro';
+const entries=(await getCollection('experience')).sort((a,b)=>a.data.order-b.data.order);
+const main=entries.filter(x=>!x.data.additional);
+const additional=entries.filter(x=>x.data.additional);
+const workEntries=await getCollection('work');
+const detailTitles=new Map(workEntries.filter(x=>x.data.detail).map(x=>[x.id,x.data.title]));
+---
+<BaseLayout title="Experience" description="Subramanian Ramanathan's professional journey across applied AI, machine learning and enterprise engineering.">
+<section class="container-site intro-space"><p class="eyebrow mb-5">Career</p><h1 class="page-title">Experience</h1><p class="muted prose-width mt-6 text-lg leading-8">My professional journey across applied AI, machine learning, enterprise engineering and analytics.</p></section>
+<section class="container-site pb-16"><ol>{main.map(x=><li class="editorial-row grid md:grid-cols-[30%_1fr] gap-6 md:gap-12"><div><h2 class="font-serif text-2xl">{x.data.company}</h2><p class="muted text-sm mt-2">{x.data.period}</p><p class="muted text-sm mt-1">{x.data.employment}{x.data.location ? ` · ${x.data.location}` : ''}</p></div><div><h3 class="text-lg font-semibold">{x.data.role}</h3>{x.data.overview && <p class="muted mt-4 leading-7 prose-width">{x.data.overview}</p>}{x.data.project&&<div class="border-l-2 border-[var(--accent)] pl-5 mt-5"><p class="eyebrow mb-2">Project · {x.data.project}</p>{x.data.projectProblem&&<p class="muted leading-7">{x.data.projectProblem}</p>}{x.data.projectWorkflow&&<p class="text-sm leading-7 mt-3">{x.data.projectWorkflow}</p>}{x.data.projectOutcome&&<p class="muted leading-7 mt-3">{x.data.projectOutcome}</p>}</div>}{x.data.contributions.length>0 && <ul class="mt-5 grid sm:grid-cols-2 gap-x-8 gap-y-2 text-sm leading-6">{x.data.contributions.map(c=><li class="border-l border-[var(--accent)] pl-3">{c}</li>)}</ul>}{x.data.technologies.length>0 && <div class="flex flex-wrap gap-2 mt-6">{x.data.technologies.map(t=><span class="tag">{t}</span>)}</div>}{x.data.relatedWork.some(id=>detailTitles.has(id)) && <div class="mt-6"><p class="eyebrow mb-3">Related work</p><div class="flex flex-wrap gap-x-5 gap-y-2">{x.data.relatedWork.filter(id=>detailTitles.has(id)).map(id=><a href={`/work/${id}/`} class="text-link text-sm">{detailTitles.get(id)} ↗</a>)}</div></div>}</div></li>)}</ol>
+{additional.length>0 && <div class="mt-12"><p class="eyebrow mb-3">Additional experience</p>{additional.map(x=><div class="editorial-row grid md:grid-cols-[30%_1fr] gap-4"><h2 class="font-serif text-2xl">{x.data.company}</h2><p>{x.data.role}</p></div>)}</div>}
+<a href="/work/" class="button-secondary mt-10">Explore my engineering work ↗</a></section>
+<ContactCTA />
+</BaseLayout>

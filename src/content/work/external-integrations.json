@@ -1,0 +1,26 @@
+{
+  "title": "External Platform Integrations",
+  "summary": "I connected external communication events to DevRev workflows through callbacks, webhooks and TypeScript snap-ins.",
+  "order": 9,
+  "featured": false,
+  "status": "published",
+  "company": "DevRev",
+  "category": "Enterprise Integrations",
+  "problem": "Customer-support processes often depend on events originating outside the primary support platform. Without integration, teams must manually move information between tools.",
+  "solution": [
+    "Ozonetel callback handling and CleverTap webhook integrations connected supported external events to customer-specific workflows.",
+    "TypeScript snap-ins and API-based components processed incoming information and initiated relevant DevRev actions."
+  ],
+  "contribution": [
+    "I developed and worked on event-processing integration components and validated that expected events reached the relevant workflow."
+  ],
+  "detail": true,
+  "customers": [
+    "CleverTap"
+  ],
+  "metrics": [],
+  "architecture": [
+    "External platform → callback or webhook → integration component → relevant DevRev workflow or action.",
+    "Conceptual event flow; no private payloads or internal identifiers are shown."
+  ]
+}

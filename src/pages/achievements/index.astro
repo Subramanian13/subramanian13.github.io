@@ -1,0 +1,11 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ContactCTA from '../../components/ContactCTA.astro';
+const entries=(await getCollection('achievements')).filter(x=>x.data.status==='published').sort((a,b)=>a.data.order-b.data.order);
+const sih=entries.find(x=>x.id==='sih-2023');const agent=entries.find(x=>x.id==='ai-agent-2024');
+---
+<BaseLayout title="Achievements" description="Two hackathon wins by Subramanian Ramanathan."><section class="container-site intro-space"><p class="eyebrow mb-4">Achievements</p><h1 class="page-title">Beyond the day job</h1><p class="muted prose-width mt-5 text-lg leading-8">Two projects that shaped how I build useful systems under constraints.</p></section>
+<section class="container-site pb-12">{sih&&<article class="grid md:grid-cols-[1.1fr_1fr] gap-8 items-center border-y border-line py-8">{sih.data.media[0]&&<img src={sih.data.media[0].src} alt={sih.data.media[0].alt} width="800" height="533" class="w-full border border-line"/>}<div><p class="eyebrow mb-3">2023 / Winner</p><h2 class="section-title">Smart India Hackathon</h2><p class="font-serif text-xl mt-4">Team Optimize Prime</p><p class="muted leading-7 mt-4">Government of Punjab employment analytics and decision support. The team built a web platform connecting data analysis, machine learning, APIs and interactive dashboards.</p><div class="flex flex-wrap gap-2 mt-5">{sih.data.technologies.map(t=><span class="tag">{t}</span>)}</div><a href={`/achievements/${sih.id}/`} class="text-link text-sm inline-block mt-6">Read the project story ↗</a></div></article>}</section>
+<section class="surface border-y border-line"><div class="container-site section-space">{agent&&<article class="grid md:grid-cols-[.45fr_1fr] gap-6"><div><p class="eyebrow">2024 / Individual Winner</p><h2 class="section-title mt-4">AI Agent Hackathon</h2></div><div><p class="muted leading-8 max-w-2xl">I independently built reusable Data Processing Nodes and an Optimizer Node with bin-based optimization for configurable AI workflows at Mad Street Den.</p><a href={`/achievements/${agent.id}/`} class="text-link text-sm inline-block mt-5">Read the project story ↗</a></div></article>}</div></section><ContactCTA/>
+</BaseLayout>

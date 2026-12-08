@@ -1,0 +1,22 @@
+{
+  "title": "RAG-based Document Intelligence",
+  "summary": "I worked on reusable retrieval and document-intelligence capabilities for finding and interpreting information in documents.",
+  "order": 12,
+  "featured": false,
+  "status": "published",
+  "company": "M2P Fintech / Mad Street Den",
+  "category": "Applied AI",
+  "problem": "Organizations need relevant information from large document sets without manually reading every file.",
+  "solution": [
+    "Embedding-based representations support retrieval of relevant document information.",
+    "Retrieved context is passed into an LLM-powered response workflow to support grounded answers."
+  ],
+  "contribution": [
+    "I worked on reusable embedding, retrieval and LLM interaction capabilities for document-related workflows."
+  ],
+  "detail": true,
+  "architecture": [
+    "Document content → embedding-based representation → relevant retrieval → LLM response.",
+    "Conceptual workflow; no proprietary document content or storage architecture is exposed."
+  ]
+}

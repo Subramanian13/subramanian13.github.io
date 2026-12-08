@@ -1,0 +1,28 @@
+{
+  "title": "Reusable AI Workflow Components",
+  "summary": "I independently built reusable data-processing nodes and an Optimizer Node for configurable AI and data workflows.",
+  "order": 14,
+  "featured": false,
+  "status": "published",
+  "company": "M2P Fintech / Mad Street Den",
+  "category": "Applied AI",
+  "problem": "Rebuilding the same AI and data-processing steps for each use case creates repeated engineering work.",
+  "solution": [
+    "Data Processing Nodes expose common processing operations as modular building blocks.",
+    "The Optimizer Node provides reusable bin-based algorithmic optimization for supported workflows.",
+    "Clear component boundaries support configuration-driven execution and reuse across use cases."
+  ],
+  "contribution": [
+    "I independently designed and implemented the data-processing and optimization components for the organization’s AI platform."
+  ],
+  "detail": true,
+  "outcomes": [
+    "This work was associated with my individual win at the Mad Street Den AI Agent Hackathon 2024."
+  ],
+  "technologies": [
+    "AI platform engineering",
+    "Configuration-driven workflows",
+    "Data processing",
+    "Algorithmic optimization"
+  ]
+}

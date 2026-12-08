@@ -1,0 +1,53 @@
+{
+  "title": "one8 WhatsApp AI Agent",
+  "summary": "I helped implement one8’s production WhatsApp support agent for knowledge-grounded answers, order assistance, ticket creation and escalation.",
+  "order": 1,
+  "featured": true,
+  "status": "published",
+  "company": "DevRev",
+  "category": "Applied AI",
+  "type": "Production deployment",
+  "problem": "E-commerce customers need timely answers about orders, deliveries and products. Repetitive requests create support load, but some conversations require current business information or a human decision. The goal was an agent that could retrieve relevant information and initiate supported actions, rather than only repeat FAQ text.",
+  "solution": [
+    "The WhatsApp experience handles general questions with knowledge-grounded answers and supports order tracking and delivery-related requests.",
+    "Supported actions include support-ticket creation, courier escalation and human handoff when automated resolution is insufficient.",
+    "Agent behaviour was checked across customer scenarios before and during production implementation."
+  ],
+  "contribution": [
+    "I worked on agent configuration, conversation design, knowledge integration, custom skills, external API integration and support workflows.",
+    "I implemented or supported ticket creation and escalation paths, validated behaviour across scenarios and supported the production rollout."
+  ],
+  "detail": true,
+  "customers": [
+    "one8"
+  ],
+  "metrics": [
+    {
+      "id": "one8-deflection",
+      "value": "~77%",
+      "label": "Support ticket deflection",
+      "context": "Reported production performance over approximately three months ending November 2026; one8 support ticket deflection",
+      "source": "Owner-approved professional content update, 8 December 2026",
+      "approved": true,
+      "featured": true,
+      "group": "production"
+    },
+    {
+      "id": "one8-csat",
+      "value": "~85%",
+      "label": "Customer satisfaction",
+      "context": "Reported production performance over approximately three months ending November 2026; CSAT on deflected one8 conversations only",
+      "source": "Owner-approved professional content update, 8 December 2026",
+      "approved": true,
+      "featured": true,
+      "group": "production"
+    }
+  ],
+  "architecture": [
+    "Customer WhatsApp message → conversational agent → relevant knowledge, order information or supported action → answer or human escalation.",
+    "This is a conceptual flow; it does not disclose one8’s internal systems or exact deployment architecture."
+  ],
+  "outcomes": [
+    "Reported production performance over approximately three months ending November 2026: approximately 77% support ticket deflection and approximately 85% CSAT on deflected conversations. These are overall solution outcomes, not outcomes attributable solely to me."
+  ]
+}

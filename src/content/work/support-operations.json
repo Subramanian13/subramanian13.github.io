@@ -1,0 +1,26 @@
+{
+  "title": "Support Operations and Reporting",
+  "summary": "I built reporting components and automation that helped support teams monitor tickets, resolution behaviour and exceptions.",
+  "order": 10,
+  "featured": false,
+  "status": "published",
+  "company": "DevRev",
+  "category": "Analytics & Automation",
+  "problem": "Support managers need visibility into ticket volume, resolution time and operational exceptions. Manual reports can delay their response to issues.",
+  "solution": [
+    "Ticket-analysis dashboards and resolution-time reporting widgets presented relevant operational information.",
+    "SLA-related notifications, exception alerts and customer-information consolidation supported day-to-day monitoring."
+  ],
+  "contribution": [
+    "I built customer-specific reporting components and worked on operational alert workflows."
+  ],
+  "detail": true,
+  "customers": [
+    "Allcargo",
+    "1% Club"
+  ],
+  "metrics": [],
+  "outcomes": [
+    "The work helped teams access support information and identify situations requiring attention. No numerical productivity result is claimed."
+  ]
+}

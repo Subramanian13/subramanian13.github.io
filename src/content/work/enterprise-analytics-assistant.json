@@ -1,0 +1,25 @@
+{
+  "title": "Slack-based Enterprise Analytics Assistant",
+  "summary": "I worked on a Slack-based assistant that connected conversational questions with reporting and information retrieval.",
+  "order": 7,
+  "featured": false,
+  "status": "published",
+  "company": "DevRev",
+  "category": "Applied AI",
+  "problem": "Business teams need ad-hoc operational answers, but finding them can require navigating dashboards or asking another team to prepare a report.",
+  "solution": [
+    "A Slack interface accepts natural-language requests for reporting and available business information.",
+    "An LLM-powered assistant connects those requests with relevant retrieval or reporting capabilities and presents an answer."
+  ],
+  "contribution": [
+    "I worked on the agentic assistant implementation and the connection between conversational AI, retrieval and reporting workflows."
+  ],
+  "detail": true,
+  "architecture": [
+    "Slack question → conversational assistant → relevant retrieval or reporting capability → response.",
+    "Conceptual flow only; data sources, tools and access controls are not publicly specified."
+  ],
+  "outcomes": [
+    "The work explored conversational access to operational information. Adoption and evaluation figures are not available."
+  ]
+}

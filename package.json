@@ -1,0 +1,27 @@
+{
+  "name": "subramanian-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test:browser": "node scripts/browser-test.mjs",
+    "review:screenshots": "node scripts/capture-review.mjs",
+    "test:static": "python3 scripts/check-static.py",
+    "test:publication": "python3 scripts/check-publication.py"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.7",
+    "@tailwindcss/vite": "^4.0.0",
+    "astro": "^7.4.14",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2",
+    "sharp": "^0.35.6"
+  }
+}

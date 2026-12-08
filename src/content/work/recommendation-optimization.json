@@ -1,0 +1,35 @@
+{
+  "title": "Azadea — Recommendation Optimization",
+  "summary": "I contributed to recommendation model evaluation and optimization for Azadea.",
+  "order": 11,
+  "featured": false,
+  "status": "published",
+  "company": "M2P Fintech / Mad Street Den",
+  "category": "Machine Learning",
+  "problem": "Retail recommendation systems need to show relevant products while also supporting broader commercial objectives. Model behaviour needs to be evaluated against both.",
+  "solution": [
+    "The work involved evaluating recommendation models, experimenting with approaches and optimizing model behaviour."
+  ],
+  "contribution": [
+    "I participated in evaluation, analysis and optimization of the recommendation approach."
+  ],
+  "detail": true,
+  "customers": [
+    "Azadea"
+  ],
+  "metrics": [
+    {
+      "id": "azadea-uplift",
+      "value": "~3%",
+      "label": "Site-wide revenue uplift contribution",
+      "context": "Recommendation model optimization contributed to this outcome",
+      "source": "Owner-approved professional content update, 8 December 2026",
+      "approved": true,
+      "featured": true,
+      "group": "other"
+    }
+  ],
+  "outcomes": [
+    "The broader work contributed to approximately 3% site-wide revenue uplift. This is a business-level outcome and not revenue attributable solely to me."
+  ]
+}

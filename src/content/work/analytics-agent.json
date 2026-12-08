@@ -1,0 +1,26 @@
+{
+  "title": "Dubai Commerce City — Analytics Agent",
+  "summary": "I worked on an LLM-powered analytics agent that let users explore datasets and trends through natural-language questions.",
+  "order": 5,
+  "featured": false,
+  "status": "published",
+  "company": "M2P Fintech / Mad Street Den",
+  "category": "Applied AI",
+  "problem": "Business users need to understand trends and relationships in available data without manually constructing every analytical query or navigating multiple reports.",
+  "solution": [
+    "The agent supported natural-language dataset exploration, correlation analysis and time-series insights.",
+    "It connected a user question to an analytical operation and presented the resulting insight in understandable language."
+  ],
+  "contribution": [
+    "I worked on the analytics agent and the connection between natural-language interaction and analytical capabilities."
+  ],
+  "detail": true,
+  "customers": [
+    "Dubai Commerce City"
+  ],
+  "metrics": [],
+  "architecture": [
+    "User question → interpretation → relevant dataset or analytical operation → result → explanation.",
+    "Conceptual workflow; the exact datasets, tools and model providers are not specified."
+  ]
+}

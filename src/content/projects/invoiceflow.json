@@ -1,0 +1,91 @@
+{
+  "title": "InvoiceFlow",
+  "summary": "An AI-assisted invoice processing prototype that extracts PDF evidence, applies deterministic financial controls and routes exceptions to human review.",
+  "order": 4,
+  "featured": true,
+  "status": "published",
+  "category": "Financial Automation / Document Intelligence",
+  "problem": "Invoice review combines document extraction with rules, exception handling and approval controls.",
+  "users": "Financial operations teams",
+  "features": [
+    {
+      "title": "Ingest and extract",
+      "description": "Accept invoice PDFs and extract fields for review.",
+      "image": {
+        "src": "/images/projects/invoiceflow/dashboard.webp",
+        "alt": "Invoice processing dashboard",
+        "caption": "Invoice processing dashboard — actual project screen using demonstration data."
+      }
+    },
+    {
+      "title": "Validate and match",
+      "description": "Check vendor, purchase order, duplicate, currency and amount information.",
+      "image": {
+        "src": "/images/projects/invoiceflow/invoice-decision.webp",
+        "alt": "Explainable invoice decision",
+        "caption": "Explainable invoice decision — actual project screen using demonstration data."
+      }
+    },
+    {
+      "title": "Resolve exceptions",
+      "description": "Present evidence for human review and record audit events.",
+      "image": {
+        "src": "/images/projects/invoiceflow/review-queue.webp",
+        "alt": "Invoice exception review queue",
+        "caption": "Invoice exception review queue — actual project screen using demonstration data."
+      }
+    }
+  ],
+  "workflow": [
+    "PDF ingestion",
+    "Extraction",
+    "Deterministic validation",
+    "Human review",
+    "Transactional approval"
+  ],
+  "decisions": [
+    "AI extracts evidence; deterministic rules decide financial eligibility.",
+    "Approval requires all mandatory checks and an atomic purchase-order allocation.",
+    "The demonstration uses synthetic financial records and does not post payments or integrate with an ERP."
+  ],
+  "detail": true,
+  "screenshots": [
+    {
+      "src": "/images/projects/invoiceflow/dashboard.webp",
+      "alt": "Invoice processing dashboard",
+      "caption": "Invoice processing dashboard — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/invoiceflow/invoice-decision.webp",
+      "alt": "Explainable invoice decision",
+      "caption": "Explainable invoice decision — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/invoiceflow/review-queue.webp",
+      "alt": "Invoice exception review queue",
+      "caption": "Invoice exception review queue — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/invoiceflow/exception-review.webp",
+      "alt": "Detailed exception review",
+      "caption": "Detailed exception review — actual project screen using demonstration data."
+    }
+  ],
+  "github": "https://github.com/Subramanian13/InvoiceFlow",
+  "video": "https://drive.google.com/file/d/1jm5PWQUINmzeJV4N3KtFeAXmAKivfFid/view?usp=drive_link",
+  "caseStudy": "https://docs.google.com/document/d/17SBfLNQ0XWCcj4uDIwiX4evxnJLHQHA9TNbsPF6psiA/edit?usp=drive_link",
+  "architecture": [
+    "React and TypeScript frontend",
+    "FastAPI and Pydantic backend",
+    "Gemini-assisted PDF extraction",
+    "Deterministic Python validation",
+    "SQLite with SQLAlchemy and Alembic"
+  ],
+  "motivation": "I built InvoiceFlow because invoice processing requires more than extracting text. The information must be checked against purchase orders and policies, with ambiguous cases routed to review.",
+  "statusNote": "Independent functional demonstration using synthetic financial records. It does not post payments or claim production invoice volume or financial savings.",
+  "future": [
+    "Evaluate extraction on more varied invoice formats.",
+    "Extend ERP and accounting integrations.",
+    "Test review workflows with finance operations professionals."
+  ]
+}

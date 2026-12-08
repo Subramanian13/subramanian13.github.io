@@ -1,0 +1,23 @@
+{
+  "title": "Enterprise Workflow Automation",
+  "summary": "I built and supported customer-specific workflows for assignment, account-access support, SLA exceptions and operational alerts.",
+  "order": 8,
+  "featured": false,
+  "status": "published",
+  "company": "DevRev",
+  "category": "Analytics & Automation",
+  "problem": "Manual assignment and exception monitoring can slow support operations. Repeated account-access requests and missed service-level conditions also need dependable escalation paths.",
+  "solution": [
+    "Assignment automation was designed to distribute incoming work more consistently.",
+    "Identity-related workflows included supported Azure MFA reset and account-unlock actions through custom snap-ins.",
+    "SLA conditions could trigger ticket creation and notifications, while operational alerts surfaced exceptions requiring attention."
+  ],
+  "contribution": [
+    "I developed or configured customer-specific assignment logic and supported the integration components for identity-related workflows.",
+    "I worked on triggers, ticketing actions and notifications for SLA and operational exceptions."
+  ],
+  "detail": true,
+  "outcomes": [
+    "These workflows supported more consistent handling of repetitive operational work. No public time-saving or fairness measure is available."
+  ]
+}

@@ -1,0 +1,7 @@
+---
+interface Metric {label:string;before?:number;after?:number;context:string}
+interface Props {metrics:Metric[]}
+const {metrics}=Astro.props;
+const comparisons=metrics.filter(m=>m.before!==undefined&&m.after!==undefined);
+---
+{comparisons.length>0&&<figure class="border border-line p-6 md:p-8"><figcaption class="font-serif text-2xl mb-2">Final hybrid decision engine evaluation</figcaption><p class="muted text-sm mb-7">Before and after values from the final evaluation. The separate ML pilot is not included in these comparisons.</p><div class="space-y-7">{comparisons.map(m=><div><h3 class="font-semibold text-sm mb-3">{m.label}</h3><div class="grid grid-cols-[3.6rem_1fr_4.6rem] gap-3 items-center text-xs"><span>Before</span><div class="h-3 bg-[var(--accent-soft)]"><div class="h-3 bg-[var(--muted)]" style={`width:${m.before}%`}></div></div><strong>{m.before}%</strong><span>After</span><div class="h-3 bg-[var(--accent-soft)]"><div class="h-3 bg-[var(--accent)]" style={`width:${m.after}%`}></div></div><strong>{m.after}%</strong></div></div>)}</div></figure>}

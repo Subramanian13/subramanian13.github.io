@@ -1,0 +1,45 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import WorkCard from '../components/WorkCard.astro';
+import ProductCard from '../components/ProductCard.astro';
+import ContactCTA from '../components/ContactCTA.astro';
+import MetricStrip from '../components/MetricStrip.astro';
+import { profile } from '../data/profile';
+import { publication } from '../data/publication';
+const allWork=await getCollection('work');
+const selectedIds=['one8-agent','fraud-decision-engine','pyspark-engine','recommendation-optimization'];
+const work=allWork.filter(x=>selectedIds.includes(x.id)&&x.data.status==='published').sort((a,b)=>selectedIds.indexOf(a.id)-selectedIds.indexOf(b.id));
+const products=(await getCollection('projects')).filter(x=>x.data.status==='published').sort((a,b)=>a.data.order-b.data.order);
+const achievements=(await getCollection('achievements')).filter(x=>x.data.status==='published').sort((a,b)=>a.data.order-b.data.order);
+const metricOrder=['one8-deflection','one8-csat','pyspark-runtime','azadea-uplift'];
+const metricCopy:Record<string,{label:string;context:string}>={
+  'one8-deflection':{label:'Support ticket deflection',context:'one8 — Three-month production period'},
+  'one8-csat':{label:'CSAT on deflected conversations',context:'one8 — Three-month production period'},
+  'pyspark-runtime':{label:'Pipeline runtime reduction',context:'PySpark execution engine'},
+  'azadea-uplift':{label:'Revenue uplift contribution',context:'Azadea — Recommendation optimization'}
+};
+const metrics=publication.professionalMetrics?allWork.flatMap(x=>x.data.metrics).filter(x=>x.approved&&x.featured).sort((a,b)=>metricOrder.indexOf(a.id)-metricOrder.indexOf(b.id)).slice(0,4).map(x=>({...x,...metricCopy[x.id]})):[];
+const domains=[['Applied AI','Production agents, RAG and workflow integration'],['Machine Learning','Classification, matching and evaluation'],['Backend Engineering','APIs, integrations and reliable workflows'],['Data Engineering','PySpark, ETL and reusable processing']];
+---
+<BaseLayout title="Home" description="AI engineer building production AI agents, machine learning systems, enterprise integrations and independent software products.">
+  <section class="container-site home-hero">
+    <div class="home-hero-copy">
+      <p class="eyebrow mb-5">AI Engineer & Product Builder</p>
+      <h1 class="home-name">Subramanian<br class="hidden sm:block"/> Ramanathan</h1>
+      <p class="home-headline">Building AI systems that solve <em class="accent font-normal">real business problems.</em></p>
+      <p class="muted max-w-2xl leading-7 mt-5">I build production AI agents, machine learning systems, enterprise integrations and independent software products.</p>
+      <p class="eyebrow mt-5">{profile.location}</p>
+      <div class="flex flex-wrap gap-3 mt-6"><a href="/work/" class="button-primary">Explore my work ↗</a><a href="/contact/" class="button-secondary">Get in touch ↗</a></div>
+      <div class="flex gap-5 mt-5 text-sm">{profile.github&&<a href={profile.github} class="text-link">GitHub ↗</a>}{profile.linkedin&&<a href={profile.linkedin} class="text-link">LinkedIn ↗</a>}</div>
+    </div>
+    {profile.portrait&&<img src={profile.portrait} alt="Portrait of Subramanian Ramanathan" width="480" height="600" fetchpriority="high" decoding="async" class="home-portrait"/>}
+  </section>
+  {metrics.length>0&&<section class="border-y border-line surface"><div class="container-site"><MetricStrip metrics={metrics}/></div></section>}
+  <section class="container-site section-space"><div class="section-heading"><div><p class="eyebrow mb-3">01 / Career</p><h2 class="section-title">Professional journey</h2></div><a href="/experience/" class="text-link text-sm">View experience ↗</a></div><div class="company-strip"><span>DevRev</span><span>M2P Fintech</span><span>Mad Street Den</span><span>Stere</span><span>TCS</span></div></section>
+  <section class="surface border-y border-line"><div class="container-site section-space"><div class="section-heading"><div><p class="eyebrow mb-3">02 / Professional engineering</p><h2 class="section-title">Selected engineering work</h2></div><a href="/work/" class="text-link text-sm">View all work ↗</a></div><div class="grid md:grid-cols-2 gap-4">{work.map(x=><WorkCard title={x.data.title} summary={x.data.summary} company={x.data.company} category={x.data.category} customers={publication.customerNames?x.data.customers:[]} outcome={publication.professionalMetrics?x.data.metrics.find(m=>m.approved&&m.group!=='pilot'&&m.group!=='final evaluation'):undefined} href={`/work/${x.id}/`} featured/>)}</div></div></section>
+  <section class="container-site section-space"><div class="section-heading"><div><p class="eyebrow mb-3">03 / Independent products</p><h2 class="section-title">Things I’ve built</h2></div><a href="/projects/" class="text-link text-sm">All projects ↗</a></div><div class="grid md:grid-cols-2 gap-x-6">{products.map(x=><ProductCard title={x.data.title} summary={x.data.summary} category={x.data.category} href={`/projects/${x.id}/`} image={x.data.screenshots[0]}/>)}</div></section>
+  <section class="surface border-y border-line"><div class="container-site section-space"><div class="section-heading"><div><p class="eyebrow mb-3">04 / Recognition</p><h2 class="section-title">Two hackathon wins</h2></div><a href="/achievements/" class="text-link text-sm">All achievements ↗</a></div><div class="grid md:grid-cols-[.9fr_1.1fr] gap-8 items-center">{achievements[0]?.data.media[0]&&<a href={`/achievements/${achievements[0].id}/`}><img src={achievements[0].data.media[0].src} alt={achievements[0].data.media[0].alt} loading="lazy" width="800" height="533" class="w-full border border-line"/></a>}<div>{achievements.map(x=><div class="editorial-row"><p class="eyebrow">{x.data.year} / {x.data.recognition}</p><h3 class="font-serif text-2xl mt-2">{x.data.event}</h3>{x.data.team&&<p class="muted text-sm mt-2">Team {x.data.team} · Government of Punjab employment analytics</p>}<a href={`/achievements/${x.id}/`} class="text-link text-sm inline-block mt-3">Read story ↗</a></div>)}</div></div></div></section>
+  <section class="container-site section-space"><div class="section-heading"><div><p class="eyebrow mb-3">05 / Capabilities</p><h2 class="section-title">What I work with</h2></div><a href="/about/" class="text-link text-sm">More about me ↗</a></div><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">{domains.map(([title,description])=><div class="border-t border-line pt-4"><h3 class="font-serif text-xl">{title}</h3><p class="muted text-sm leading-6 mt-2">{description}</p></div>)}</div></section>
+  <ContactCTA/>
+</BaseLayout>

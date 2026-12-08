@@ -1,0 +1,6 @@
+---
+interface Metric {value:string;label:string;context:string}
+interface Props {metrics:Metric[]}
+const {metrics}=Astro.props;
+---
+{metrics.length>0&&<div class="grid grid-cols-2 lg:grid-cols-4 border-y border-line">{metrics.map((m,i)=><div class:list={['py-7 px-5 border-line',{'border-r':i<metrics.length-1}]}><strong class="font-serif text-[clamp(2rem,4vw,3.4rem)] leading-none tracking-tight">{m.value}</strong><p class="font-semibold text-sm mt-4">{m.label}</p><p class="muted text-xs leading-5 mt-2">{m.context}</p></div>)}</div>}

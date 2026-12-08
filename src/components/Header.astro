@@ -1,0 +1,38 @@
+---
+const links = [
+  { label: 'Experience', href: '/experience/' }, { label: 'Engineering Work', href: '/work/' },
+  { label: 'Projects', href: '/projects/' }, { label: 'Achievements', href: '/achievements/' },
+  { label: 'About', href: '/about/' }, { label: 'Contact', href: '/contact/' },
+];
+const pathname = Astro.url.pathname;
+const active = (href: string) => pathname === href || pathname.startsWith(href);
+---
+<header class="site-header border-b border-line relative z-20">
+  <div class="container-site flex min-h-16 items-center justify-between gap-5">
+    <a href="/" class="identity font-semibold tracking-tight" aria-label="Subramanian Ramanathan, home">SR<span class="accent">.</span><span class="identity-name font-normal muted"> / Subramanian Ramanathan</span></a>
+    <div class="flex items-center gap-2">
+      <nav aria-label="Primary navigation" class="desktop-nav items-center gap-5 text-sm font-medium">
+        {links.map(link => <a href={link.href} class:list={['nav-link', { 'is-active': active(link.href) }]} aria-current={active(link.href) ? 'page' : undefined}>{link.label}</a>)}
+      </nav>
+      <button id="theme-toggle" type="button" class="icon-button" aria-label="Switch color theme" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>
+      <button id="menu-toggle" type="button" class="icon-button mobile-menu-button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+  </div>
+  <nav id="mobile-menu" aria-label="Mobile navigation" hidden class="mobile-menu container-site border-t border-line py-4">
+    {links.map(link => <a href={link.href} class:list={['mobile-link', { 'is-active': active(link.href) }]} aria-current={active(link.href) ? 'page' : undefined}>{link.label}</a>)}
+  </nav>
+</header>
+<script is:inline>
+  const root = document.documentElement;
+  const themeButton = document.getElementById('theme-toggle');
+  const menuButton = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  const syncTheme = () => { const dark = root.dataset.theme === 'dark'; themeButton?.setAttribute('aria-pressed', String(dark)); themeButton?.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme'); };
+  syncTheme();
+  themeButton?.addEventListener('click', () => { const next = root.dataset.theme === 'dark' ? 'light' : 'dark'; root.dataset.theme = next; try { localStorage.setItem('theme', next); } catch {} syncTheme(); });
+  const closeMenu = (restoreFocus = false) => { if (!menu || !menuButton) return; menu.hidden = true; menuButton.setAttribute('aria-expanded','false'); menuButton.setAttribute('aria-label','Open navigation'); if (restoreFocus) menuButton.focus(); };
+  menuButton?.addEventListener('click', () => { if (!menu) return; const opening = menu.hidden; menu.hidden = !opening; menuButton.setAttribute('aria-expanded',String(opening)); menuButton.setAttribute('aria-label',opening ? 'Close navigation' : 'Open navigation'); if (opening) menu.querySelector('a')?.focus(); });
+  menu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => closeMenu()));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu && !menu.hidden) closeMenu(true); });
+  matchMedia('(min-width: 1024px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
+</script>

@@ -1,0 +1,11 @@
+---
+import { profile } from '../data/profile';
+const links = [['Work','/work/'],['Projects','/projects/'],['Experience','/experience/'],['Achievements','/achievements/'],['About','/about/'],['Contact','/contact/']];
+---
+<footer class="border-t border-line mt-24">
+  <div class="container-site py-12 grid md:grid-cols-[1fr_auto] gap-10">
+    <div><a href="/" class="font-serif text-2xl">{profile.name}</a><p class="muted mt-2 text-sm">{profile.title} · {profile.location}</p><div class="flex gap-5 mt-4 text-sm">{profile.github&&<a href={profile.github} class="text-link">GitHub ↗</a>}{profile.linkedin&&<a href={profile.linkedin} class="text-link">LinkedIn ↗</a>}</div></div>
+    <nav aria-label="Footer navigation" class="flex flex-wrap gap-x-6 gap-y-3 text-sm">{links.map(([label,href]) => <a href={href} class="nav-link">{label}</a>)}</nav>
+  </div>
+  <div class="container-site border-t border-line py-6 flex flex-wrap justify-between gap-4 text-xs muted"><span>© {new Date().getFullYear()} {profile.name}</span><a href="#top" class="nav-link">Back to top ↑</a></div>
+</footer>

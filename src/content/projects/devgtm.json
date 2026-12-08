@@ -1,0 +1,71 @@
+{
+  "title": "DevGTM",
+  "summary": "A free developer GTM audit that turns a company website into a cited report and connects optional lead interest to a private growth workspace.",
+  "order": 1,
+  "featured": true,
+  "status": "published",
+  "category": "GTM Intelligence / Applied AI",
+  "problem": "Developer-tool teams need a focused way to turn market research into go-to-market intelligence.",
+  "users": "Developer-tool companies",
+  "features": [
+    {
+      "title": "GTM intelligence",
+      "description": "Research and intelligence generation for a developer-tool go-to-market workflow.",
+      "image": {
+        "src": "/images/projects/devgtm/01-public-landing.webp",
+        "alt": "Public audit landing page",
+        "caption": "Public audit landing page — actual project screen using demonstration data."
+      }
+    }
+  ],
+  "workflow": [],
+  "decisions": [
+    "Reports show citations and coverage limits; optional contact capture follows the free audit.",
+    "Workspace activity and conversion figures shown in the demo are synthetic.",
+    "The project is independent and has no Reo.Dev affiliation or demonstrated signup impact."
+  ],
+  "detail": true,
+  "screenshots": [
+    {
+      "src": "/images/projects/devgtm/01-public-landing.webp",
+      "alt": "Public audit landing page",
+      "caption": "Public audit landing page — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/devgtm/04-report-overview.webp",
+      "alt": "Developer GTM audit report",
+      "caption": "Developer GTM audit report — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/devgtm/06-sdk-package-intelligence.webp",
+      "alt": "SDK and package intelligence",
+      "caption": "SDK and package intelligence — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/devgtm/07-growth-recommendations.webp",
+      "alt": "Evidence-backed growth recommendations",
+      "caption": "Evidence-backed growth recommendations — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/devgtm/11-conversion-analytics.webp",
+      "alt": "Acquisition and conversion analytics",
+      "caption": "Acquisition and conversion analytics — actual project screen using demonstration data."
+    }
+  ],
+  "github": "https://github.com/Subramanian13/DevGTM",
+  "video": "https://drive.google.com/file/d/1sCz2KgNLpAwzqC6fFFuVmJZhHVCwcSNK/view?usp=drive_link",
+  "caseStudy": "https://drive.google.com/file/d/1-nwiplL_h7uZcd78uNZAN4ubp6jkmV6E/view?usp=drive_link",
+  "architecture": [
+    "Next.js App Router, TypeScript and Zod",
+    "Supabase PostgreSQL with durable worker stages",
+    "Public source collection from documentation, repositories and SDK packages",
+    "Deterministic scoring with evidence-bound AI recommendations"
+  ],
+  "motivation": "I built DevGTM to explore how AI could help developer-focused go-to-market teams find relevant opportunities without repeating the same manual research for every account.",
+  "statusNote": "Independent product demonstration. The reports and workspace illustrate a workflow; I do not claim production customers, commercial revenue or measured pipeline impact.",
+  "future": [
+    "Evaluate whether generated intelligence helps actual GTM users make better decisions.",
+    "Improve transparency and relevance of scoring and recommendations.",
+    "Expand appropriate data sources after validating output quality."
+  ]
+}

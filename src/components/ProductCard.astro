@@ -1,0 +1,5 @@
+---
+interface Props { title:string; summary:string; category:string; href:string; image?:{src:string;alt:string} }
+const {title,summary,category,href,image}=Astro.props;
+---
+<article class="product-card border-t border-line py-6"><a href={href} aria-label={`Explore ${title}`} class="product-card-image block mb-5">{image&&<img src={image.src} alt={image.alt} loading="lazy" width="720" height="450" class="w-full h-full object-contain border border-line surface"/>}</a><p class="eyebrow mb-2">{category}</p><h3 class="font-serif text-2xl tracking-tight">{title}</h3><p class="muted leading-6 text-sm mt-3 max-w-xl">{summary}</p><a href={href} class="text-link text-sm inline-block mt-4" aria-label={`Explore ${title} case study`}>Explore product ↗</a></article>

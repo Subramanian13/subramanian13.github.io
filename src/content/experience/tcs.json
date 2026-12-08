@@ -1,0 +1,31 @@
+{
+  "title": "Tata Consultancy Services",
+  "summary": "Analyst",
+  "order": 4,
+  "featured": false,
+  "status": "published",
+  "company": "Tata Consultancy Services",
+  "role": "Analyst Intern",
+  "contributions": [
+    "I worked with Amazon product and customer review data and cleaned it in Python.",
+    "I processed review text for sentiment analysis and organized the results for analysis.",
+    "I developed Power BI visualizations to explore customer sentiment and product-level review patterns."
+  ],
+  "technologies": [
+    "Python",
+    "Power BI",
+    "Natural language processing",
+    "Data preprocessing",
+    "Sentiment analysis",
+    "ETL"
+  ],
+  "relatedWork": [],
+  "additional": false,
+  "period": "May 2023 – July 2023",
+  "employment": "Internship and project work",
+  "overview": "During my TCS internship, I worked on Amazon Product Review Sentiment Analysis. I prepared review data, analyzed customer sentiment and presented product-level insights through an interactive Power BI dashboard.",
+  "project": "Amazon Product Review Sentiment Analysis",
+  "projectProblem": "Large volumes of product reviews make it difficult to see customer sentiment and compare feedback across products by manual reading.",
+  "projectWorkflow": "Amazon product and review data → Python cleaning and text preprocessing → sentiment analysis → structured dataset → Power BI dashboard.",
+  "projectOutcome": "I built an interactive dashboard for exploring product-level reviews and customer sentiment. This was internship project work, not a commercial deployment."
+}

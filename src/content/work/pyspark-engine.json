@@ -1,0 +1,48 @@
+{
+  "title": "Configuration-driven PySpark Engine",
+  "summary": "I restructured a configuration-driven PySpark execution framework to reuse processing components and avoid unnecessary work.",
+  "order": 4,
+  "featured": true,
+  "status": "published",
+  "company": "M2P Fintech / Mad Street Den",
+  "category": "Data Engineering",
+  "problem": "Redundant reads, unnecessary joins and processing of unused data increase pipeline runtime. Repeated custom processing logic also makes workflows harder to maintain.",
+  "solution": [
+    "The framework uses configuration to assemble reusable processing and validation operations for supported workflows.",
+    "I restructured execution logic to avoid unnecessary joins, redundant data reads and processing of data that the workflow did not require.",
+    "The optimization reduced work done by the pipeline rather than relying only on more compute."
+  ],
+  "contribution": [
+    "I restructured the existing PySpark processing framework and organized reusable execution components.",
+    "I reviewed data flow between operations, removed unnecessary joins and reads, and avoided processing irrelevant data."
+  ],
+  "detail": true,
+  "customers": [],
+  "metrics": [
+    {
+      "id": "pyspark-runtime",
+      "value": "~50%",
+      "label": "Pipeline runtime reduction",
+      "context": "Configuration-driven PySpark engine",
+      "source": "Owner-approved professional content update, 8 December 2026",
+      "approved": true,
+      "featured": true,
+      "group": "other"
+    }
+  ],
+  "architecture": [
+    "Workflow configuration → execution framework → required data reads → configured processing operations → validation → output.",
+    "Conceptual data flow; dataset size, cluster configuration and exact benchmark workload are not disclosed."
+  ],
+  "outcomes": [
+    "The reported pipeline runtime fell by approximately 50% after restructuring execution and removing unnecessary joins, reads and processing."
+  ],
+  "technologies": [
+    "Python",
+    "PySpark",
+    "Apache Spark",
+    "ETL",
+    "Configuration-driven processing",
+    "Performance optimization"
+  ]
+}

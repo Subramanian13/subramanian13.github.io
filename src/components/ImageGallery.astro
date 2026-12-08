@@ -1,0 +1,25 @@
+---
+interface Image { src:string; alt:string; caption?:string }
+interface Props { images:Image[] }
+const {images}=Astro.props;
+---
+{images.length>0&&<div class="gallery grid md:grid-cols-2 gap-5">{images.map((image,i)=><figure><button type="button" class="gallery-open block w-full text-left aspect-[16/10]" data-src={image.src} data-alt={image.alt} data-caption={image.caption||''} aria-label={`Enlarge image ${i+1}: ${image.alt}`}><img src={image.src} alt={image.alt} loading="lazy" class="w-full h-full object-contain border border-line surface" /></button>{image.caption&&<figcaption class="muted text-sm mt-2">{image.caption}</figcaption>}</figure>)}</div>}
+{images.length>0&&<dialog class="gallery-dialog" aria-label="Enlarged product image"><div class="flex items-center justify-between gap-3 mb-3"><div class="flex gap-2"><button type="button" class="gallery-prev button-secondary" aria-label="Previous image">← Previous</button><button type="button" class="gallery-next button-secondary" aria-label="Next image">Next →</button></div><button type="button" class="gallery-close button-secondary" aria-label="Close enlarged image">Close ×</button></div><img alt="" class="max-h-[72vh] max-w-full object-contain mx-auto" /><p class="muted text-sm mt-3"></p></dialog>}
+<script is:inline>
+for(const gallery of document.querySelectorAll('.gallery')){
+  const dialog=gallery.nextElementSibling;
+  if(!(dialog instanceof HTMLDialogElement))continue;
+  const buttons=[...gallery.querySelectorAll('.gallery-open')];
+  const img=dialog.querySelector('img');
+  const caption=dialog.querySelector('p');
+  let index=0,opener;
+  const show=(next)=>{index=(next+buttons.length)%buttons.length;const button=buttons[index];img.src=button.dataset.src;img.alt=button.dataset.alt;caption.textContent=button.dataset.caption||'';};
+  buttons.forEach((button,i)=>button.addEventListener('click',()=>{opener=button;show(i);dialog.showModal();dialog.querySelector('.gallery-close')?.focus();}));
+  dialog.querySelector('.gallery-prev')?.addEventListener('click',()=>show(index-1));
+  dialog.querySelector('.gallery-next')?.addEventListener('click',()=>show(index+1));
+  dialog.querySelector('.gallery-close')?.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();show(index-1)}if(e.key==='ArrowRight'){e.preventDefault();show(index+1)}});
+  dialog.addEventListener('close',()=>opener?.focus());
+  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+}
+</script>

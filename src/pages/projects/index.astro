@@ -1,0 +1,8 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import ContactCTA from '../../components/ContactCTA.astro';
+const entries=(await getCollection('projects')).sort((a,b)=>a.data.order-b.data.order);
+---
+<BaseLayout title="Projects" description="Independent software products by Subramanian Ramanathan across AI, business operations and automation."><section class="container-site intro-space"><p class="eyebrow mb-5">Independent products</p><h1 class="page-title">Things I’ve built</h1><p class="muted prose-width mt-6 text-lg leading-8">Independent software products exploring practical problems across business operations, AI agents and intelligent automation.</p></section><section class="container-site pb-16 grid md:grid-cols-2 gap-x-8">{entries.map(x=><ProductCard title={x.data.title} summary={x.data.summary} category={x.data.category} href={`/projects/${x.id}/`} image={x.data.screenshots[0]}/>)}</section><ContactCTA /></BaseLayout>

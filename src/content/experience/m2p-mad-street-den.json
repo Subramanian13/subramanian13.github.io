@@ -1,0 +1,35 @@
+{
+  "title": "M2P Fintech / Mad Street Den",
+  "summary": "Built machine learning systems, AI agents and reusable data-platform components across enterprise use cases.",
+  "order": 2,
+  "featured": true,
+  "status": "published",
+  "company": "M2P Fintech / Mad Street Den",
+  "role": "AI/ML Engineer",
+  "period": "January 2024 – April 2026",
+  "employment": "Full-time",
+  "overview": "At Mad Street Den and M2P Fintech, I worked across customer-specific AI and machine-learning solutions and reusable platform capabilities. The work included data preparation, model evaluation, LLM applications and configurable data processing across banking, retail, commerce and public-sector use cases.",
+  "contributions": [
+    "I prepared and validated data, developed machine-learning models and evaluated classification and predictive results.",
+    "I worked on Federal Bank fraud decisioning, Dubai Commerce City conversational analytics and Walmart product matching.",
+    "I contributed to Azadea recommendation optimization and an early-warning use case for the Argentina Ministry of Education.",
+    "I built a configuration-driven PySpark framework and reusable AI workflow and validation components."
+  ],
+  "technologies": [
+    "Python",
+    "SQL",
+    "PySpark",
+    "Machine learning",
+    "Embeddings",
+    "RAG"
+  ],
+  "relatedWork": [
+    "fraud-decision-engine",
+    "analytics-agent",
+    "product-matching",
+    "pyspark-engine",
+    "recommendation-optimization",
+    "document-intelligence"
+  ],
+  "additional": false
+}

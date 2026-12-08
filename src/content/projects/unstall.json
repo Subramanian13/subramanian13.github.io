@@ -1,0 +1,98 @@
+{
+  "title": "Unstall",
+  "summary": "A conversational assistant that investigates stalled recruitment workflows, proposes controlled recovery and verifies whether the original blocker cleared.",
+  "order": 2,
+  "featured": true,
+  "status": "published",
+  "category": "Agentic AI / Recruitment Operations",
+  "problem": "Recruitment workflows can stall without a clear investigation and recovery path.",
+  "users": "Recruitment operations teams",
+  "features": [
+    {
+      "title": "Discover and investigate",
+      "description": "Surface a stalled workflow and examine the context behind it.",
+      "image": {
+        "src": "/images/projects/unstall/chat.webp",
+        "alt": "Conversational recruitment operations assistant",
+        "caption": "Conversational recruitment operations assistant — actual project screen using demonstration data."
+      }
+    },
+    {
+      "title": "Plan and approve",
+      "description": "Propose a recovery action with a human approval step.",
+      "image": {
+        "src": "/images/projects/unstall/investigation.webp",
+        "alt": "Evidence-backed stalled-job investigation",
+        "caption": "Evidence-backed stalled-job investigation — actual project screen using demonstration data."
+      }
+    },
+    {
+      "title": "Execute and resolve",
+      "description": "Control execution, simulation and resolution as distinct stages.",
+      "image": {
+        "src": "/images/projects/unstall/approval.webp",
+        "alt": "Separate approval of a recovery action",
+        "caption": "Separate approval of a recovery action — actual project screen using demonstration data."
+      }
+    }
+  ],
+  "workflow": [
+    "Discovery",
+    "Investigation",
+    "Recovery planning",
+    "Approval",
+    "Execution",
+    "Simulation",
+    "Resolution"
+  ],
+  "decisions": [
+    "A separate approver authorizes the exact proposed action before execution.",
+    "A completed action is not treated as a resolved blocker; fresh evidence is checked later.",
+    "The project uses fictional records and sandbox effects, not a live Recruiterflow integration."
+  ],
+  "detail": true,
+  "screenshots": [
+    {
+      "src": "/images/projects/unstall/chat.webp",
+      "alt": "Conversational recruitment operations assistant",
+      "caption": "Conversational recruitment operations assistant — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/unstall/investigation.webp",
+      "alt": "Evidence-backed stalled-job investigation",
+      "caption": "Evidence-backed stalled-job investigation — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/unstall/approval.webp",
+      "alt": "Separate approval of a recovery action",
+      "caption": "Separate approval of a recovery action — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/unstall/follow-up.webp",
+      "alt": "Scheduled follow-up status",
+      "caption": "Scheduled follow-up status — actual project screen using demonstration data."
+    },
+    {
+      "src": "/images/projects/unstall/verified-resolution.webp",
+      "alt": "Verified blocker resolution",
+      "caption": "Verified blocker resolution — actual project screen using demonstration data."
+    }
+  ],
+  "github": "https://github.com/Subramanian13/Unstall",
+  "video": "https://drive.google.com/file/d/1hurYVNqHu5MYs-qnhSsdVh2QU8pdjvgD/view?usp=drive_link",
+  "caseStudy": "https://drive.google.com/file/d/15i9uqhC6x0GKk3J57D-QlCjcVEY2rQUl/view?usp=drive_link",
+  "architecture": [
+    "React chat and FastAPI service",
+    "PostgreSQL for operational facts, approvals and scheduled work",
+    "Celery Beat, Redis and workers for background dispatch",
+    "LangGraph for bounded investigation and planning",
+    "Scoped local MCP services for fictional recruitment, communication, calendar and knowledge tools"
+  ],
+  "motivation": "I wanted to investigate a common recruitment-operations problem: workflows stall when information is missing, actions are delayed or stakeholders wait on one another. Unstall explores diagnosis, recovery planning and controlled action.",
+  "statusNote": "Independent prototype using fictional recruitment records and sandbox effects. Simulated resolutions are not actual hires or recovered commercial opportunities.",
+  "future": [
+    "Validate recovery recommendations with recruitment professionals.",
+    "Expand supported stalled-workflow scenarios.",
+    "Improve agent evaluation and integration reliability."
+  ]
+}

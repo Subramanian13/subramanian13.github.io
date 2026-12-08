@@ -1,0 +1,19 @@
+{
+  "title": "Stere",
+  "summary": "Analyst Intern",
+  "order": 3,
+  "featured": false,
+  "status": "published",
+  "company": "Stere",
+  "role": "Analyst Intern",
+  "period": "June 2023 – September 2023",
+  "employment": "Internship",
+  "contributions": [
+    "I collected, organized and analyzed information about insurance providers and products.",
+    "I supported preparation of structured data for insurance workflows."
+  ],
+  "technologies": [],
+  "relatedWork": [],
+  "additional": false,
+  "overview": "At Stere, I worked on insurance-related data collection, preparation and analysis for insurance technology implementations. The internship introduced me to industry-specific data and how structured information supports operational use."
+}

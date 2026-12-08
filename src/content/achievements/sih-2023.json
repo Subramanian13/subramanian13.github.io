@@ -1,0 +1,48 @@
+{
+  "title": "Smart India Hackathon 2023 — Winner",
+  "summary": "As part of Team Optimize Prime, I won Smart India Hackathon 2023 for a Government of Punjab employment analytics and decision-support solution.",
+  "order": 1,
+  "featured": true,
+  "status": "published",
+  "event": "Smart India Hackathon 2023",
+  "year": 2023,
+  "recognition": "Winner",
+  "project": "Team Optimize Prime built a web-based analytical and decision-support platform for the Punjab Ghar Ghar Rozgar and Karobar Mission. It combined data analysis, machine learning, external APIs and interactive visualizations.",
+  "detail": true,
+  "links": [
+    {
+      "label": "Smart India Hackathon post",
+      "href": "https://lnkd.in/p/gwYj36t9"
+    }
+  ],
+  "media": [
+    {
+      "src": "/images/achievements/sih-2023-award.webp",
+      "alt": "Smart India Hackathon 2023 winners receiving an award on stage",
+      "caption": "Smart India Hackathon 2023 award ceremony — photograph from Subramanian Ramanathan’s public LinkedIn post."
+    }
+  ],
+  "problem": "The employment platform holds information about job seekers, opportunities and user activity. Stakeholders need usable analytical views to understand behaviour, employment patterns, engagement and the effectiveness of platform activities.",
+  "solution": [
+    "Interactive dashboards covered employment, user behaviour, demographic and advertisement effectiveness analysis.",
+    "The solution included job recommendation and machine-learning-powered analytical features.",
+    "A Python backend and external APIs supported data processing and a React.js interface presented the resulting insights."
+  ],
+  "contribution": "I contributed as a member of Team Optimize Prime to the analytics and decision-support solution. The team’s work spanned frontend development, Python backend services, machine learning and external API integration; I do not claim sole ownership of those parts.",
+  "outcome": "Winner — Smart India Hackathon 2023.",
+  "team": "Optimize Prime",
+  "technologies": [
+    "React.js",
+    "CSS",
+    "Python",
+    "FastAPI",
+    "Flask",
+    "Machine learning",
+    "Data analytics",
+    "External APIs"
+  ],
+  "architecture": [
+    "Data sources and external APIs → Python processing layer → analytics and machine learning → backend APIs → React dashboard → stakeholder insights.",
+    "Sanitized conceptual architecture; no database, hosting or specific model is implied."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Mad Street Den AI Agent Hackathon 2024 — Individual Winner",
+  "summary": "I won the Mad Street Den AI Agent Hackathon 2024 as an individual participant by building reusable Data Processing Nodes and an Optimizer Node.",
+  "order": 2,
+  "featured": true,
+  "status": "published",
+  "event": "Mad Street Den AI Agent Hackathon 2024",
+  "year": 2024,
+  "recognition": "Individual Winner",
+  "project": "I built modular processing and bin-based optimization capabilities that could be incorporated into configurable AI and data workflows.",
+  "detail": true,
+  "problem": "Repeatedly rebuilding common operations slows platform development and makes each use case harder to maintain.",
+  "solution": [
+    "Reusable Data Processing Nodes for supported workflow operations.",
+    "An Optimizer Node with bin-based algorithmic optimization capabilities.",
+    "Modular components designed for reuse across different workflows."
+  ],
+  "contribution": "I independently designed and implemented the submitted components.",
+  "outcome": "Individual Winner — Mad Street Den AI Agent Hackathon 2024.",
+  "organizer": "Mad Street Den",
+  "relatedWork": "/work/ai-workflow-components/"
+}

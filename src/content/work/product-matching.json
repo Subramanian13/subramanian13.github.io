@@ -1,0 +1,27 @@
+{
+  "title": "Walmart — Product Matching System",
+  "summary": "I worked on a multi-stage matching pipeline for Walmart product records using semantic and structured signals.",
+  "order": 6,
+  "featured": false,
+  "status": "published",
+  "company": "M2P Fintech / Mad Street Den",
+  "category": "Machine Learning",
+  "problem": "Product records may describe the same or equivalent item using different titles, wording and structured attributes. A single text-similarity score can miss important distinctions.",
+  "solution": [
+    "Embedding representations identify semantically relevant candidate matches.",
+    "Cross-encoder scoring assesses candidate pairs in more detail.",
+    "Structured feature enrichment adds product attributes, and a boosting-based classifier combines the available signals."
+  ],
+  "contribution": [
+    "I worked on embedding-based representations, cross-encoder scoring, feature enrichment and classification within the matching pipeline."
+  ],
+  "detail": true,
+  "customers": [
+    "Walmart"
+  ],
+  "metrics": [],
+  "architecture": [
+    "Product records → embedding candidates → pairwise scoring → structured feature enrichment → classification.",
+    "Conceptual multi-stage flow; exact models and data fields are not disclosed."
+  ]
+}

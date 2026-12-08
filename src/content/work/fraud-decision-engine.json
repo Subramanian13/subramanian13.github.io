@@ -1,0 +1,99 @@
+{
+  "title": "Federal Bank — Hybrid Fraud Decision Engine",
+  "summary": "I developed and evaluated an XGBoost fraud classifier integrated with Federal Bank’s existing business-rule engine; the final hybrid decision system was deployed to production.",
+  "order": 2,
+  "featured": true,
+  "status": "published",
+  "company": "M2P Fintech / Mad Street Den",
+  "category": "Machine Learning",
+  "problem": "Predefined fraud rules provide predictable controls but can flag legitimate transactions and miss relationships between transaction characteristics. The challenge was to introduce predictive scoring without removing established business controls.",
+  "solution": [
+    "An XGBoost classifier produced transaction-level predictive scores from prepared features.",
+    "Existing business rules and model predictions fed hybrid decision logic, including pass-through handling.",
+    "The ML pilot and the final hybrid-system evaluation were measured and presented separately."
+  ],
+  "contribution": [
+    "I developed and evaluated the XGBoost fraud classifier, analyzed rule performance and integrated ML scoring with the wider fraud decision workflow.",
+    "I evaluated precision, recall and F1 for the model and false positive rate for the overall decision system, focusing on the balance between fraud detection and legitimate transaction handling."
+  ],
+  "detail": true,
+  "customers": [
+    "Federal Bank"
+  ],
+  "metrics": [
+    {
+      "id": "fraud-pilot-precision",
+      "value": "77%",
+      "label": "Pilot precision",
+      "context": "ML pilot evaluation; distinct from final hybrid-system evaluation",
+      "source": "Owner-approved professional content update, 8 December 2026",
+      "approved": true,
+      "featured": false,
+      "group": "pilot"
+    },
+    {
+      "id": "fraud-pilot-recall",
+      "value": "73%",
+      "label": "Pilot recall",
+      "context": "ML pilot evaluation; distinct from final hybrid-system evaluation",
+      "source": "Owner-approved professional content update, 8 December 2026",
+      "approved": true,
+      "featured": false,
+      "group": "pilot"
+    },
+    {
+      "id": "fraud-final-f1",
+      "value": "30.18% → 35.3%",
+      "label": "F1 score",
+      "context": "Final hybrid decision engine evaluation",
+      "source": "Owner-approved professional content update, 8 December 2026",
+      "approved": true,
+      "featured": false,
+      "group": "final evaluation",
+      "before": 30.18,
+      "after": 35.3
+    },
+    {
+      "id": "fraud-final-precision",
+      "value": "40.9% → 45.45%",
+      "label": "Precision",
+      "context": "Final hybrid decision engine evaluation",
+      "source": "Owner-approved professional content update, 8 December 2026",
+      "approved": true,
+      "featured": false,
+      "group": "final evaluation",
+      "before": 40.9,
+      "after": 45.45
+    },
+    {
+      "id": "fraud-final-fpr",
+      "value": "3.2% → 3.02%",
+      "label": "False positive rate",
+      "context": "Final hybrid decision engine evaluation",
+      "source": "Owner-approved professional content update, 8 December 2026",
+      "approved": true,
+      "featured": false,
+      "group": "final evaluation",
+      "before": 3.2,
+      "after": 3.02
+    }
+  ],
+  "architecture": [
+    "Transaction data → feature preparation → XGBoost fraud classification; existing business rules → rule evaluation.",
+    "Model predictions and business-rule outputs → hybrid decision logic → transaction decision. This is a sanitized conceptual flow, not the bank’s internal architecture."
+  ],
+  "outcomes": [
+    "The final hybrid decision system was deployed to production. The supplied metrics describe its reported evaluation, not ongoing production monitoring.",
+    "In that evaluation, F1 increased by 5.12 percentage points, precision by 4.55 points and false positive rate decreased by 0.18 points. The separate ML pilot reported 77% precision and 73% recall."
+  ],
+  "type": "Production deployment; metrics are from the reported evaluation",
+  "technologies": [
+    "Python",
+    "XGBoost",
+    "Machine learning",
+    "Binary classification",
+    "Feature engineering",
+    "Business rule engines",
+    "Model evaluation"
+  ]
+}
