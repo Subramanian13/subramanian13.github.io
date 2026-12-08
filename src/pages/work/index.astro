@@ -6,7 +6,13 @@ import ContactCTA from '../../components/ContactCTA.astro';
 import { publication } from '../../data/publication';
 const entries=(await getCollection('work')).filter(x=>x.data.status==='published').sort((a,b)=>a.data.order-b.data.order);
 const categories=['All','Applied AI','Machine Learning','Data Engineering','Enterprise Integrations','Analytics & Automation'];
-const customers=[...new Set(entries.flatMap(x=>x.data.customers))];
+const additionalCustomers=[
+  {name:'PeopleStrong',company:'DevRev'},
+  {name:'Quince',company:'M2P Fintech / Mad Street Den'},
+  {name:'UPS',company:'M2P Fintech / Mad Street Den'},
+  {name:'Landmark',company:'M2P Fintech / Mad Street Den'},
+];
+const customers=[...new Set([...entries.flatMap(x=>x.data.customers),...additionalCustomers.map(x=>x.name)])];
 const featuredIds=new Set(['one8-agent','fraud-decision-engine','pyspark-engine','recommendation-optimization']);
 const featured=entries.filter(x=>featuredIds.has(x.id));
 const additional=entries.filter(x=>!featuredIds.has(x.id));
@@ -14,7 +20,7 @@ const companies=['All companies','DevRev','M2P Fintech / Mad Street Den'];
 ---
 <BaseLayout title="Engineering Work" description="Professional engineering solutions across applied AI, machine learning, integrations and data engineering.">
 <section class="container-site intro-space"><p class="eyebrow mb-5">Professional engineering</p><h1 class="page-title">Engineering work</h1><p class="muted prose-width mt-6 text-lg leading-8">Solutions across enterprise AI, machine learning, data platforms, customer experience and business automation.</p></section>
-{publication.customerNames && <section class="container-site pb-12"><p class="eyebrow mb-4">Selected customers and industries</p><div class="flex flex-wrap gap-x-7 gap-y-3 border-y border-line py-5">{customers.map(name=><span class="font-serif text-lg">{name}</span>)}</div><p class="muted text-xs mt-3">Work delivered through the employers named in each project. Customer names do not imply endorsement.</p></section>}
+{publication.customerNames && <section class="container-site pb-12"><p class="eyebrow mb-4">Selected customers and industries</p><div class="flex flex-wrap gap-x-7 gap-y-3 border-y border-line py-5">{customers.map(name=><span class="font-serif text-lg">{name}</span>)}</div><p class="muted text-xs mt-3">PeopleStrong was served through DevRev; Quince, UPS and Landmark through M2P Fintech / Mad Street Den. Other work was delivered through the employer named in each project. Customer names do not imply endorsement.</p></section>}
 <section class="container-site pb-8" aria-label="Filter engineering work"><div class="flex flex-wrap gap-2" role="group" aria-label="Category">{categories.map((c,i)=><button type="button" class:list={['filter-button',{selected:i===0}]} data-category={c} aria-pressed={i===0}>{c}</button>)}</div><div class="flex flex-wrap items-center gap-3 mt-5"><label for="company-filter" class="text-sm font-semibold">Company</label><select id="company-filter" class="filter-select">{companies.map(c=><option value={c}>{c}</option>)}</select><button id="reset-filters" type="button" class="text-link text-sm">Reset filters</button><p id="result-count" class="muted text-sm ml-auto" aria-live="polite">{entries.length} results</p></div></section>
 <section class="container-site pb-16"><div id="featured-section"><p class="eyebrow mb-4">Featured work</p><div class="grid md:grid-cols-2 gap-4">{featured.map(x=><div data-work-item data-category={x.data.category} data-company={x.data.company}><WorkCard title={x.data.title} summary={x.data.problem||x.data.summary} category={x.data.category} company={x.data.company} customers={publication.customerNames?x.data.customers:[]} outcome={publication.professionalMetrics?x.data.metrics.find(m=>m.approved&&m.group!=='pilot'&&m.group!=='final evaluation'):undefined} href={`/work/${x.id}/`} featured/></div>)}</div></div><div id="additional-section" class="mt-12"><p class="eyebrow mb-4">More engineering work</p><div class="border-t border-line">{additional.map(x=><article data-work-item data-category={x.data.category} data-company={x.data.company} class="editorial-row grid md:grid-cols-[12rem_1fr_auto] gap-3 md:gap-6 items-start"><div><p class="eyebrow">{x.data.category}</p><p class="muted text-xs mt-2">{x.data.company}</p></div><div><h2 class="font-serif text-xl">{x.data.title}</h2><p class="muted text-sm leading-6 mt-2 max-w-2xl">{x.data.summary}</p></div><a href={`/work/${x.id}/`} class="text-link text-sm">Read case study ↗</a></article>)}</div></div><div id="empty-state" hidden class="border border-line p-8 mt-4"><p>No work matches these filters.</p><button id="empty-reset" type="button" class="text-link mt-4">Reset filters</button></div></section>
 <ContactCTA />
